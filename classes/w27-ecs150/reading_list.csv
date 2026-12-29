@@ -3,8 +3,8 @@ date,topic,slides,required_reading,optional_reading,disc_leaders,table_class
 1/6/2027,P: Processes,,,"OSTEP: Processes
 <br><b>Project 1 out</b>
 <br><b>Project 2 out</b>",,
-1/8/2027,P: OS Architectures,,,OSTEP: Process APIs,,
-1/11/2027,P: Process APIs,,,OSTEP: Process APIs,,
+1/8/2027,P: Process APIs,,,OSTEP: Process APIs,,
+1/11/2027,P: OS Architectures,,,OSTEP: Process APIs,,
 1/13/2027,A: Address space and translation,,,"OSTEP: Address Space, Address translation and OSTEP: Direct Execution
 <br><b>Project 1 due</b>",,
 1/15/2027,T: Concurrency and threads,,,OSTEP: Concurrency and threads<br><b>Quiz 1 in discussion</b>,,
