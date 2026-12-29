@@ -72,7 +72,7 @@ def nav_for_class(class_name):
         return [{'page': 'index.html', 'label': 'Home'},
                {'page': 'grading.html', 'label': 'Grading'},
                {'page': 'lectures.html', 'label': 'Lectures'},
-               {'page': 'quizzes.html', 'label': 'Midterms'},
+               {'page': 'quizzes.html', 'label': 'Tests and quizzes'},
                {'page': 'project.html', 'label': 'Project'}]
     elif class_name == 'w18-ecs188':
         return [{'page': 'index.html', 'label': 'Home'},
